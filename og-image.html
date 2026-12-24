@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden;
+    background:
+      radial-gradient(680px 460px at 6% -12%, #16293d 0%, rgba(22,41,61,0) 62%),
+      radial-gradient(620px 440px at 100% 6%, #1b2b46 0%, rgba(27,43,70,0) 58%),
+      #0E1621;
+    color: #e9eef6;
+    font-family: "Segoe UI", -apple-system, Arial, sans-serif;
+    display: flex; align-items: center; gap: 56px; padding: 0 72px;
+    box-sizing: border-box;
+  }
+  .logo {
+    width: 230px; height: 230px; border-radius: 56px; flex: 0 0 auto;
+    background: #0E1621; box-shadow: inset 0 0 0 3px rgba(56,189,248,0.35), 0 26px 70px rgba(56,189,248,0.18);
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+  }
+  .logo img { width: 190px; height: 190px; display: block; }
+  h1 { font-size: 82px; line-height: 1.05; margin: 0; letter-spacing: -2px; }
+  .sub { font-size: 38px; color: #a9b6ca; margin: 18px 0 0; }
+  .pill {
+    display: inline-block; margin-top: 38px; padding: 18px 38px; border-radius: 999px;
+    background: linear-gradient(135deg, #38BDF8, #F5C518); color: #0E1621;
+    font-size: 34px; font-weight: 700;
+  }
+  .meta { margin-top: 26px; color: #8a97ad; font-size: 30px; }
+</style>
+</head>
+<body>
+  <div class="logo"><img src="favicon.svg"></div>
+  <div>
+    <h1>Смета ремонта</h1>
+    <p class="sub">План квартиры, материалы и расчёт</p>
+    <span class="pill">Скачать приложение для Android</span>
+    <p class="meta">Считает офлайн · смета в PDF · можно отправить в мессенджер</p>
+  </div>
+</body>
+</html>
